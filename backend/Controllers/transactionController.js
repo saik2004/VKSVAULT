@@ -82,4 +82,41 @@ const getHistory = async (req, res) => {
   }
 };
 
-module.exports = { createTransaction, getTransactions, getHistory };
+const deleteTransaction = async (req, res) => {
+  try {
+    const adjustBalance = req.query.adjust === "true";
+
+    const txn = await Transaction.findById(req.params.id);
+    if (!txn) return res.status(404).json({ message: "Transaction not found" });
+
+    if (adjustBalance) {
+      // undo the entry: deleting a credit lowers the balance, so don't allow negative
+      if (txn.type === "credit") {
+        const bank = await Account.findById(txn.account);
+        if (bank) {
+          const all = await Transaction.find({ account: bank._id }).lean();
+          const balance = all.reduce(
+            (s, t) => s + (t.type === "credit" ? t.amount : -t.amount),
+            bank.openingBalance
+          );
+          if (balance - txn.amount < 0) {
+            return res
+              .status(400)
+              .json({ message: "Cannot delete: this bank's balance would go negative" });
+          }
+        }
+      }
+    } else {
+      // keep the balance: fold the entry into the opening balance
+      const delta = txn.type === "credit" ? txn.amount : -txn.amount;
+      await Account.findByIdAndUpdate(txn.account, { $inc: { openingBalance: delta } });
+    }
+
+    await txn.deleteOne();
+    res.json({ message: "Deleted" });
+  } catch (err) {
+    res.status(400).json({ message: err.message });
+  }
+};
+
+module.exports = { createTransaction, getTransactions, getHistory, deleteTransaction };

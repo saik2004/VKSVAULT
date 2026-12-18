@@ -1,7 +1,7 @@
 import BankBadge from "./BankBadge";
 import { rupees } from "../ui";
 
-export default function HistoryRow({ t }) {
+export default function HistoryRow({ t, onDelete }) {
   const credit = t.type === "credit";
   const d = new Date(t.date);
   const when = d.toLocaleString("en-IN", {
@@ -34,6 +34,15 @@ export default function HistoryRow({ t }) {
         </p>
         <p className="whitespace-nowrap text-[11px] text-slate-400">{when}</p>
       </div>
+      <button
+        onClick={() => onDelete(t)}
+        aria-label="Delete transaction"
+        className="grid h-8 w-8 shrink-0 place-items-center rounded-lg text-slate-400 transition hover:bg-rose-500/10 hover:text-rose-600"
+      >
+        <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M3 6h18M8 6V4h8v2M6 6l1 14h10l1-14M10 11v5M14 11v5" />
+        </svg>
+      </button>
     </div>
   );
 }

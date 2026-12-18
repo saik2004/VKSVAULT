@@ -3,6 +3,8 @@ import { Link } from "react-router-dom";
 import axios from "axios";
 import { API, rupees } from "../ui";
 import HistoryRow from "../components/HistoryRow";
+import DeleteTransactionModal from "../components/DeleteTransactionModal";
+import { useToast } from "../components/Toast";
 
 const startOfDay = (d) =>
   new Date(d.getFullYear(), d.getMonth(), d.getDate()).getTime();
@@ -29,6 +31,7 @@ const chip = (active) =>
   }`;
 
 export default function History() {
+  const toast = useToast();
   const [owners, setOwners] = useState([]);
   const [owner, setOwner] = useState("");
   const [items, setItems] = useState([]);
@@ -39,6 +42,7 @@ export default function History() {
   const [error, setError] = useState("");
   const reqId = useRef(0);
   const sentinel = useRef(null);
+  const [toDelete, setToDelete] = useState(null);
 
   useEffect(() => {
     axios
@@ -173,7 +177,7 @@ export default function History() {
               </h2>
               <div className="space-y-2">
                 {list.map((t) => (
-                  <HistoryRow key={t._id} t={t} />
+                  <HistoryRow key={t._id} t={t} onDelete={setToDelete} />
                 ))}
               </div>
             </div>
@@ -194,6 +198,23 @@ export default function History() {
           )}
         </section>
       </main>
+
+      {toDelete && (
+        <DeleteTransactionModal
+          t={toDelete}
+          onClose={() => setToDelete(null)}
+          onDone={(adjusted) => {
+            toast({
+              kind: "removed",
+              title: `${rupees(toDelete.amount)} ${toDelete.type} deleted`,
+              message: `${toDelete.bankName.toUpperCase()} · ${toDelete.owner}, balance ${adjusted ? "updated" : "unchanged"}`,
+            });
+            setToDelete(null);
+            setItems([]);
+            load(1, true);
+          }}
+        />
+      )}
     </div>
   );
 }
