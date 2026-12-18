@@ -12,7 +12,7 @@ import { useToast } from "../components/Toast";
 import { rupeesInWords } from "../words";
 
 
-const APP_NAME = "VKS VAULT"; 
+const APP_NAME = "VAULT"; 
 
 const AVATARS = [
   "from-violet-500 to-fuchsia-500",
