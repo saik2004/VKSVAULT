@@ -22,6 +22,8 @@ Savings spread across several people's bank accounts are hard to see as one numb
 - **Toast notifications** for every credit, debit and new bank
 - **Dark and light themes**, responsive from phone to desktop
 - **PIN-protected API** so only people with the family PIN can read or change data
+<img width="1024" height="768" alt="15" src="https://github.com/user-attachments/assets/8a4d9ab2-6f19-463d-b30e-5b88b484a96d" />
+
 
 ## Tech stack
 
