@@ -22,21 +22,32 @@ Savings spread across several people's bank accounts are hard to see as one numb
 - **Toast notifications** for every credit, debit and new bank
 - **Dark and light themes**, responsive from phone to desktop
 - **PIN-protected API** so only people with the family PIN can read or change data
-<img width="1024" height="768" alt="1" src="https://github.com/user-attachments/assets/48f93aaf-8730-4f5d-8a76-d50f2dfc876f" />
-<img width="1024" height="768" alt="2" src="https://github.com/user-attachments/assets/92d1497a-83be-41e9-9937-b31fa10c1bfc" />
-<img width="1024" height="768" alt="3" src="https://github.com/user-attachments/assets/e18b2005-27a1-4244-aae6-3b15a1f0c1c1" />
-<img width="1024" height="768" alt="4" src="https://github.com/user-attachments/assets/b2ddf6cd-3df7-4480-9063-25b9c2028c5e" />
-<img width="1024" height="768" alt="5" src="https://github.com/user-attachments/assets/fc2e5a40-4cb1-4def-b44a-1be2adb53ff9" />
-<img width="1024" height="768" alt="6" src="https://github.com/user-attachments/assets/edfd0b09-c9a2-454c-b7fc-d56c33b97902" />
-<img width="1024" height="768" alt="7" src="https://github.com/user-attachments/assets/d9ef67eb-7bfa-40e7-93e0-8ca244961066" />
-<img width="1024" height="768" alt="8" src="https://github.com/user-attachments/assets/88adf49f-c9fb-48a9-8afe-1442505d4010" />
-<img width="1024" height="768" alt="9" src="https://github.com/user-attachments/assets/9e2c14ef-8125-4052-a310-f6619818745a" />
-<img width="1024" height="768" alt="10" src="https://github.com/user-attachments/assets/2254587c-910c-44c1-9e45-83911870bae8" />
-<img width="1024" height="768" alt="11" src="https://github.com/user-attachments/assets/474c858e-52a9-427a-ba33-a6c5c6012fac" />
-<img width="1024" height="768" alt="12" src="https://github.com/user-attachments/assets/83552340-54e1-44aa-b659-19be5af1e339" />
-<img width="1024" height="768" alt="13" src="https://github.com/user-attachments/assets/43ef30e7-4ef0-41f3-8505-67a939a2e1e8" />
-<img width="1024" height="768" alt="14" src="https://github.com/user-attachments/assets/01325d5c-98f4-4e79-ba71-673d5414c476" />
-<img width="1024" height="768" alt="15" src="https://github.com/user-attachments/assets/ca47c15a-7d05-4ed0-8f14-93a1151c15cc" />
+
+## Screenshots
+
+<table>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/48f93aaf-8730-4f5d-8a76-d50f2dfc876f" alt="Screenshot 1" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/92d1497a-83be-41e9-9937-b31fa10c1bfc" alt="Screenshot 2" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/e18b2005-27a1-4244-aae6-3b15a1f0c1c1" alt="Screenshot 3" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/b2ddf6cd-3df7-4480-9063-25b9c2028c5e" alt="Screenshot 4" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/fc2e5a40-4cb1-4def-b44a-1be2adb53ff9" alt="Screenshot 5" width="100%"></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/edfd0b09-c9a2-454c-b7fc-d56c33b97902" alt="Screenshot 6" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/d9ef67eb-7bfa-40e7-93e0-8ca244961066" alt="Screenshot 7" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/88adf49f-c9fb-48a9-8afe-1442505d4010" alt="Screenshot 8" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/9e2c14ef-8125-4052-a310-f6619818745a" alt="Screenshot 9" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/2254587c-910c-44c1-9e45-83911870bae8" alt="Screenshot 10" width="100%"></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/474c858e-52a9-427a-ba33-a6c5c6012fac" alt="Screenshot 11" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/83552340-54e1-44aa-b659-19be5af1e339" alt="Screenshot 12" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/43ef30e7-4ef0-41f3-8505-67a939a2e1e8" alt="Screenshot 13" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/01325d5c-98f4-4e79-ba71-673d5414c476" alt="Screenshot 14" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/ca47c15a-7d05-4ed0-8f14-93a1151c15cc" alt="Screenshot 15" width="100%"></td>
+  </tr>
+</table>
 
 
 ## Tech stack
