@@ -206,11 +206,28 @@ In MongoDB Atlas, allow network access from anywhere (`0.0.0.0/0`) since Vercel'
 
 This project was built quickly with AI assistance as a pair programmer. Every part was then reviewed, tested and debugged by hand, including edge cases such as duplicate banks, overdraft checks, and CORS and environment configuration, so that speed did not come at the cost of quality.
 
-## Roadmap
+## Coming in the next version
 
-- Spending statistics by category and month
-- Savings runway estimate based on monthly spending
-- Undo and audit options for edits
+- 📊 **Visual spending insights:** pie charts and graphs showing where the money goes, by category and month
+- ⏳ **Savings runway:** how many months the savings will last at the current spending rate
+
+## The problem it solves
+
+Family savings rarely sit in one place. They are spread across several people's bank accounts, and money moves in and out all the time. Nobody has the full picture, so even simple questions are hard to answer:
+
+- How much do we have in total, right now?
+- Which account is the money actually in?
+- Where did it go, and when?
+
+| Before | With VKS |
+|---|---|
+| Balances scattered across banks and passbooks | One live total for the whole family |
+| Checking each bank app separately | Every person and bank in a single screen |
+| No record of why money was taken out | Every credit and debit logged with a category and note |
+| Mistakes fixed by guesswork | Safe corrections, with the choice to keep or update the balance |
+| Sharing finances over chat or paper | A private, PIN-protected app only the family can open |
+
+The goal is simple: **everyone in the family can see the same numbers, and every rupee is accounted for.**
 
 ## Author
 
